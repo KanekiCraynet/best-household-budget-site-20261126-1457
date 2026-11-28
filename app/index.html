@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth &amp; Ledger: a household budget planner that runs entirely in your browser. Track income and spending, set category budgets, save for goals, and see where the money goes — no account, no network.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">🏠 Hearth &amp; Ledger</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/planner" data-nav="planner">Planner</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <p class="sample-note">Sample household · example figures — edit or reset any time</p>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <p>Hearth &amp; Ledger keeps your budget on your own device: everything is stored in this browser (localStorage) and nothing is sent anywhere. All figures shown on first load are <strong>example figures</strong> for a sample household — replace them with your own.</p>
+  <p><a href="#/reports">Export / import your data</a> · <a href="#/planner">Try the 50 · 30 · 20 planner</a></p>
+</footer>
+</body>
+</html>
